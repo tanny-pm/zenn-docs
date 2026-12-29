@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="システム構成図" id="sticks3-system">
+    <mxGraphModel dx="800" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="540" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="local" value="自宅（ローカル）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4f8ff;strokeColor=#7aa2d6;dashed=1;verticalAlign=top;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="330" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="sticks3" value="M5StickS3&#xa;Muse Gadget SDKファームウェア&#xa;音声入出力 / 字幕 / ダッシュボード表示" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#e07b39;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="90" width="250" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="iphone" value="iPhone（Museアプリ）&#xa;ペアリング / Wi-Fi設定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="70" y="240" width="250" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="mac" value="Mac&#xa;Web Flasher書き込み（USB）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="70" y="374" width="250" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud" value="クラウド" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f2ff;strokeColor=#9a7bd6;dashed=1;verticalAlign=top;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="440" y="30" width="330" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="backend" value="Museバックエンド&#xa;音声認識 / 会話 / 読み上げ&#xa;SDKトークンでデバイス認証" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c4dff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="90" width="250" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="vm" value="私のバーチャルマシン（MuseのVM）&#xa;ダッシュボード画像生成・30分更新&#xa;栄養レポート / 天気取得" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c4dff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="270" width="250" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-wifi" value="Wi-Fi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#e07b39;strokeWidth=2;startArrow=classic;endArrow=classic;" edge="1" parent="1" source="sticks3" target="backend">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-backend-vm" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#7c4dff;strokeWidth=2;startArrow=classic;endArrow=classic;" edge="1" parent="1" source="backend" target="vm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-pairing" value="ペアリング" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#888888;dashed=1;" edge="1" parent="1" source="iphone" target="sticks3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-usb" value="USB書き込み" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#888888;dashed=1;" edge="1" parent="1" source="mac" target="sticks3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

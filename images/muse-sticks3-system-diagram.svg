@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+  <rect width="800" height="540" fill="#ffffff"/>
+  <!-- ローカル -->
+  <rect x="30" y="30" width="330" height="480" rx="12" fill="#f4f8ff" stroke="#7aa2d6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="195" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#33507a">自宅（ローカル）</text>
+
+  <!-- StickS3 -->
+  <rect x="70" y="90" width="250" height="100" rx="10" fill="#ffffff" stroke="#e07b39" stroke-width="2.5"/>
+  <text x="195" y="122" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">M5StickS3</text>
+  <text x="195" y="148" text-anchor="middle" font-size="13" fill="#555">Muse Gadget SDKファームウェア</text>
+  <text x="195" y="170" text-anchor="middle" font-size="13" fill="#555">音声入出力 / 字幕 / ダッシュボード表示</text>
+
+  <!-- iPhone -->
+  <rect x="70" y="240" width="250" height="84" rx="10" fill="#ffffff" stroke="#888" stroke-width="2"/>
+  <text x="195" y="270" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">iPhone（Museアプリ）</text>
+  <text x="195" y="296" text-anchor="middle" font-size="13" fill="#555">ペアリング / Wi-Fi設定</text>
+
+  <!-- Mac -->
+  <rect x="70" y="374" width="250" height="84" rx="10" fill="#ffffff" stroke="#888" stroke-width="2"/>
+  <text x="195" y="404" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Mac</text>
+  <text x="195" y="430" text-anchor="middle" font-size="13" fill="#555">Web Flasher書き込み（USB）</text>
+
+  <!-- クラウド -->
+  <rect x="440" y="30" width="330" height="480" rx="12" fill="#f7f2ff" stroke="#9a7bd6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="605" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#4a337a">クラウド</text>
+
+  <!-- Museバックエンド -->
+  <rect x="480" y="90" width="250" height="100" rx="10" fill="#ffffff" stroke="#7c4dff" stroke-width="2.5"/>
+  <text x="605" y="122" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">Museバックエンド</text>
+  <text x="605" y="148" text-anchor="middle" font-size="13" fill="#555">音声認識 / 会話 / 読み上げ</text>
+  <text x="605" y="170" text-anchor="middle" font-size="13" fill="#555">SDKトークンでデバイス認証</text>
+
+  <!-- VM -->
+  <rect x="480" y="270" width="250" height="130" rx="10" fill="#ffffff" stroke="#7c4dff" stroke-width="2.5"/>
+  <text x="605" y="302" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">私のバーチャルマシン</text>
+  <text x="605" y="328" text-anchor="middle" font-size="13" fill="#555">（MuseのVM）</text>
+  <text x="605" y="354" text-anchor="middle" font-size="13" fill="#555">ダッシュボード画像生成・30分更新</text>
+  <text x="605" y="376" text-anchor="middle" font-size="13" fill="#555">栄養レポート / 天気取得</text>
+
+  <!-- 矢印: StickS3 <-> バックエンド -->
+  <line x1="320" y1="140" x2="480" y2="140" stroke="#e07b39" stroke-width="2.5"/>
+  <polygon points="480,140 466,133 466,147" fill="#e07b39"/>
+  <polygon points="320,140 334,133 334,147" fill="#e07b39"/>
+  <text x="400" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#b35a1e">Wi-Fi</text>
+
+  <!-- 矢印: バックエンド <-> VM -->
+  <line x1="605" y1="190" x2="605" y2="270" stroke="#7c4dff" stroke-width="2.5"/>
+  <polygon points="605,270 598,256 612,256" fill="#7c4dff"/>
+  <polygon points="605,190 598,204 612,204" fill="#7c4dff"/>
+
+  <!-- 矢印: iPhone -> StickS3 (ペアリング) -->
+  <line x1="195" y1="240" x2="195" y2="190" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="195,190 188,204 202,204" fill="#888"/>
+  <text x="210" y="220" font-size="12" fill="#666">ペアリング</text>
+
+  <!-- 矢印: Mac -> StickS3 (USB) -->
+  <path d="M 70 416 L 48 416 L 48 140 L 70 140" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="70,140 56,133 56,147" fill="#888"/>
+  <text x="40" y="290" font-size="12" fill="#666" transform="rotate(-90 40 290)" text-anchor="middle">USB書き込み</text>
+</svg>
